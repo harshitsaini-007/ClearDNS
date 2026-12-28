@@ -1,0 +1,15 @@
+{
+  "cdn_and_cloud": [
+    "cloudfront.net",
+    "akamai.net",
+    "akamaiedge.net",
+    "googleapis.com",
+    "gstatic.com"
+  ],
+  "os_and_updates": [
+    "microsoft.com",
+    "windowsupdate.com",
+    "apple.com",
+    "icloud.com"
+  ]
+}
